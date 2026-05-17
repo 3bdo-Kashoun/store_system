@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Dockerfile" />
+  </Folder>
+  <Project Path="store_system.DataAccess/store_system.DataAccess.csproj" Id="a560b352-0658-4c51-bdcc-5927eda5709f" />
+  <Project Path="store_system.DTOs/store_system.DTOs.csproj" Id="1efbd0ca-3af8-4df6-8793-87a073abf8e1" />
+  <Project Path="store_system.Moldes/store_system.Moldes.csproj" Id="d4412bc5-32bb-4214-a6bd-6e903cd39fe9" />
+  <Project Path="store_system_api/store_system_api.csproj" />
+</Solution>
